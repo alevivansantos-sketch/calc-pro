@@ -1,1 +1,1 @@
-FREE 1.1.1 — Extraia os seis arquivos e envie diretamente à raiz de calc-pro. Acesse /calc-pro/index.html. Link Facebook requer internet.
+FREE 1.1.3. Extraia e envie os seis arquivos para a raiz do repositorio. Teste antes de publicar. Tensoes limitadas ao escopo do aplicativo, nao lista normativa completa.
