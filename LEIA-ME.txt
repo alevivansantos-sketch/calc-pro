@@ -1,1 +1,1 @@
-FREE 1.1.3. Extraia e envie os seis arquivos para a raiz do repositorio. Teste antes de publicar. Tensoes limitadas ao escopo do aplicativo, nao lista normativa completa.
+FREE 2.2.1 — versão de testes. Abra index.html localmente. Para PWA, publique os seis arquivos na raiz do repositório via HTTPS após validação. Seções são candidatos de triagem, não dimensionamento normativo. Confirme ampacidade, PE, curto-circuito e coordenação.
